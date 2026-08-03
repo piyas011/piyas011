@@ -1,45 +1,32 @@
-markdown
 <h1 align="center">Hi 👋, I'm Piyas</h1>
 
-<h3 align="center">
-Passionate Frontend Web Developer from Bangladesh 🇧🇩
-</h3>
+<h3 align="center">💻 Passionate Frontend Web Developer from Bangladesh 🇧🇩</h3>
 
 <p align="center">
-I love building responsive websites, solving JavaScript problems, and continuously improving my development skills.
+  I love building responsive websites, solving JavaScript problems, and learning modern web technologies.
+</p>
+
+<p align="center">
+  <img src="https://readme-typing-svg.demolab.com?font=Poppins&size=24&pause=1000&color=00F7FF&center=true&vCenter=true&width=700&lines=Frontend+Web+Developer;JavaScript+Learner;Problem+Solver;Always+Learning+New+Things" />
 </p>
 
 ---
 
-## 🚀 About Me
+# 👨‍💻 About Me
 
-- 🌱 Currently learning **Advanced JavaScript**
-- 💻 Passionate about **Frontend Development**
-- 🎯 Goal: Become a Professional Frontend Web Developer
-- 🧠 Love solving coding challenges
-- 📚 Learning something new every day
-- ⚡ Fun Fact: I believe consistency beats talent.
+- 🌱 Currently Learning **Advanced JavaScript**
+- 🎯 Goal: Become a Professional Frontend Developer
+- 💻 Love Building Responsive Websites
+- 🚀 Improving Problem Solving Every Day
+- 📚 Self-Taught Web Developer
+- ⚡ Believe in Consistency
 
 ---
 
-## 🛠️ Tech Stack
+# 🛠 Tech Stack
 
-### Languages
-
-<p>
-<img src="https://skillicons.dev/icons?i=html,css,js" />
-</p>
-
-### Tools
-
-<p>
-<img src="https://skillicons.dev/icons?i=git,github,vscode" />
-</p>
-
-### Currently Learning
-
-<p>
-<img src="https://skillicons.dev/icons?i=react" />
+<p align="center">
+<img src="https://skillicons.dev/icons?i=html,css,js,git,github,vscode,react" />
 </p>
 
 ---
@@ -48,9 +35,9 @@ I love building responsive websites, solving JavaScript problems, and continuous
 
 <p align="center">
 
-<img height="180em" src="https://github-readme-stats.vercel.app/api?username=piyas011&show_icons=true&theme=tokyonight"/>
+<img height="170" src="https://github-readme-stats.vercel.app/api?username=piyas011&show_icons=true&theme=tokyonight"/>
 
-<img height="180em" src="https://github-readme-stats.vercel.app/api/top-langs/?username=piyas011&layout=compact&theme=tokyonight"/>
+<img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=piyas011&layout=compact&theme=tokyonight"/>
 
 </p>
 
@@ -66,11 +53,11 @@ I love building responsive websites, solving JavaScript problems, and continuous
 
 ---
 
-# 🏆 GitHub Trophies
+# 🏆 GitHub Trophy
 
 <p align="center">
 
-<img src="https://github-profile-trophy.vercel.app/?username=piyas011&theme=tokyonight&margin-w=15&margin-h=15"/>
+<img src="https://github-profile-trophy.vercel.app/?username=piyas011&theme=tokyonight&column=4"/>
 
 </p>
 
@@ -78,66 +65,83 @@ I love building responsive websites, solving JavaScript problems, and continuous
 
 # 📈 Contribution Graph
 
-[![Piyas's github activity graph](https://github-readme-activity-graph.vercel.app/graph?username=YOUR_USERNAME&theme=tokyo-night)](https://github.com/piyas011)
+<p align="center">
+
+<img src="https://github-readme-activity-graph.vercel.app/graph?username=piyas011&theme=tokyo-night"/>
+
+</p>
 
 ---
 
-# 🎯 Current Goals
+# 📚 Currently Learning
 
-- ✅ Master JavaScript
-- ✅ Learn React.js
-- ✅ Build 20+ Real Projects
-- ✅ Improve Problem Solving
-- ✅ Learn Backend Development
-- ✅ Get My First Developer Job
-
----
-
-# 📂 Featured Projects
-
-| Project | Description |
-|----------|-------------|
-| JavaScript Tasks | JavaScript practice and problem solving |
-| Responsive Website | HTML & CSS responsive project |
-| Landing Page | Modern landing page design |
-| Calculator App | JavaScript calculator |
-| Portfolio Website | Personal portfolio |
+- JavaScript ES6+
+- DOM Manipulation
+- APIs
+- React.js
+- Git & GitHub
 
 ---
 
-# 📊 Coding Progress
+# 🎯 Goals
+
+✅ Master JavaScript
+
+✅ Learn React.js
+
+✅ Build Amazing Projects
+
+✅ Learn Backend Development
+
+✅ Become a Professional Web Developer
+
+---
+
+# 🚀 Featured Projects
+
+| Project | Technology |
+|----------|------------|
+| JavaScript Practice | JavaScript |
+| Responsive Website | HTML CSS |
+| Landing Page | HTML CSS |
+| Portfolio Website | HTML CSS JavaScript |
+| Calculator App | JavaScript |
+
+---
+
+# 💻 Coding Progress
 
 ```text
 HTML        ████████████████████ 100%
 CSS         ██████████████████░░ 90%
 JavaScript  ███████████████░░░░░ 75%
-React       ██████░░░░░░░░░░░░░░ 30%
+React.js    ███████░░░░░░░░░░░░░ 35%
 Git         █████████████████░░░ 85%
 ```
 
 ---
 
-# 💬 Quote
+# 🌐 Connect With Me
 
-> "Success is built by consistent effort, not by occasional motivation."
-
----
-
-# 📫 Connect With Me
-
-<p>
+<p align="center">
 
 <a href="https://github.com/piyas011">
-<img src="https://skillicons.dev/icons?i=github" />
+<img src="https://skillicons.dev/icons?i=github"/>
 </a>
 
 </p>
 
 ---
 
+# 💬 Quote
+
+> "Consistency is more powerful than motivation."
+
+---
+
 <p align="center">
 
-### ⭐ Thanks for visiting my profile!
+⭐ Thanks for visiting my profile.
 
 If you like my work, don't forget to ⭐ my repositories.
 
