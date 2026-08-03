@@ -1,10 +1,145 @@
-<h1>👋 Hi, I'm Piyas Ahmed</h1>
-<p>I enjoy turning ideas into responsive and user-friendly websites while continuously improving my problem-solving skills.</p>
-<h2>🚀 Languages and Tools I Use</h2>
-<p><a target="_blank" href="https://raw.githubusercontent.com/devicons/devicon/master/icons/javascript/javascript-original.svg" style="display: inline-block;"><img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/javascript/javascript-original.svg" alt="javascript" width="42" height="42" /></a></p>
-<h2>⚡️ Where to find me</h2>
-<p><a target="_blank" href="https://www.facebook.com/https://www.facebook.com/piyas.ahmed.5249" style="display: inline-block;"><img src="https://img.shields.io/badge/facebook-logo?style=for-the-badge&logo=facebook&logoColor=white&color=%230866ff" alt="facebook" /></a></p>
-<p><img align="center" src="https://github-readme-stats.vercel.app/api?username=piyas121&show_icons=true&locale=en" alt="piyas121" /></p>
-<p><img align="center" src="https://github-readme-streak-stats.herokuapp.com/?user=piyas121&" alt="piyas121" /></p>
-<p><img src="https://github-readme-stats.vercel.app/api/top-langs?username=piyas121&show_icons=true&locale=en&layout=compact" alt="piyas121" /></p>
-<p><a href="https://github.com/ryo-ma/github-profile-trophy"><img src="https://github-profile-trophy.vercel.app/?username=piyas121" alt="piyas121" /></a></p>
+````markdown
+<h1 align="center">Hi 👋, I'm Piyas</h1>
+
+<h3 align="center">
+Passionate Frontend Web Developer from Bangladesh 🇧🇩
+</h3>
+
+<p align="center">
+I love building responsive websites, solving JavaScript problems, and continuously improving my development skills.
+</p>
+
+---
+
+## 🚀 About Me
+
+- 🌱 Currently learning **Advanced JavaScript**
+- 💻 Passionate about **Frontend Development**
+- 🎯 Goal: Become a Professional Frontend Web Developer
+- 🧠 Love solving coding challenges
+- 📚 Learning something new every day
+- ⚡ Fun Fact: I believe consistency beats talent.
+
+---
+
+## 🛠️ Tech Stack
+
+### Languages
+
+<p>
+<img src="https://skillicons.dev/icons?i=html,css,js" />
+</p>
+
+### Tools
+
+<p>
+<img src="https://skillicons.dev/icons?i=git,github,vscode" />
+</p>
+
+### Currently Learning
+
+<p>
+<img src="https://skillicons.dev/icons?i=react" />
+</p>
+
+---
+
+# 📊 GitHub Stats
+
+<p align="center">
+
+<img height="180em" src="https://github-readme-stats.vercel.app/api?username=YOUR_USERNAME&show_icons=true&theme=tokyonight"/>
+
+<img height="180em" src="https://github-readme-stats.vercel.app/api/top-langs/?username=YOUR_USERNAME&layout=compact&theme=tokyonight"/>
+
+</p>
+
+---
+
+# 🔥 GitHub Streak
+
+<p align="center">
+
+<img src="https://streak-stats.demolab.com?user=YOUR_USERNAME&theme=tokyonight"/>
+
+</p>
+
+---
+
+# 🏆 GitHub Trophies
+
+<p align="center">
+
+<img src="https://github-profile-trophy.vercel.app/?username=YOUR_USERNAME&theme=tokyonight&margin-w=15&margin-h=15"/>
+
+</p>
+
+---
+
+# 📈 Contribution Graph
+
+[![Piyas's github activity graph](https://github-readme-activity-graph.vercel.app/graph?username=YOUR_USERNAME&theme=tokyo-night)](https://github.com/YOUR_USERNAME)
+
+---
+
+# 🎯 Current Goals
+
+- ✅ Master JavaScript
+- ✅ Learn React.js
+- ✅ Build 20+ Real Projects
+- ✅ Improve Problem Solving
+- ✅ Learn Backend Development
+- ✅ Get My First Developer Job
+
+---
+
+# 📂 Featured Projects
+
+| Project | Description |
+|----------|-------------|
+| JavaScript Tasks | JavaScript practice and problem solving |
+| Responsive Website | HTML & CSS responsive project |
+| Landing Page | Modern landing page design |
+| Calculator App | JavaScript calculator |
+| Portfolio Website | Personal portfolio |
+
+---
+
+# 📊 Coding Progress
+
+```text
+HTML        ████████████████████ 100%
+CSS         ██████████████████░░ 90%
+JavaScript  ███████████████░░░░░ 75%
+React       ██████░░░░░░░░░░░░░░ 30%
+Git         █████████████████░░░ 85%
+```
+
+---
+
+# 💬 Quote
+
+> "Success is built by consistent effort, not by occasional motivation."
+
+---
+
+# 📫 Connect With Me
+
+<p>
+
+<a href="https://github.com/YOUR_USERNAME">
+<img src="https://skillicons.dev/icons?i=github" />
+</a>
+
+</p>
+
+---
+
+<p align="center">
+
+### ⭐ Thanks for visiting my profile!
+
+If you like my work, don't forget to ⭐ my repositories.
+
+</p>
+````
