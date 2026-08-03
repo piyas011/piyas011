@@ -48,9 +48,9 @@ I love building responsive websites, solving JavaScript problems, and continuous
 
 <p align="center">
 
-<img height="180em" src="https://github-readme-stats.vercel.app/api?username=YOUR_USERNAME&show_icons=true&theme=tokyonight"/>
+<img height="180em" src="https://github-readme-stats.vercel.app/api?username=piyas011&show_icons=true&theme=tokyonight"/>
 
-<img height="180em" src="https://github-readme-stats.vercel.app/api/top-langs/?username=YOUR_USERNAME&layout=compact&theme=tokyonight"/>
+<img height="180em" src="https://github-readme-stats.vercel.app/api/top-langs/?username=piyas011&layout=compact&theme=tokyonight"/>
 
 </p>
 
@@ -60,7 +60,7 @@ I love building responsive websites, solving JavaScript problems, and continuous
 
 <p align="center">
 
-<img src="https://streak-stats.demolab.com?user=YOUR_USERNAME&theme=tokyonight"/>
+<img src="https://streak-stats.demolab.com?user=piyas011&theme=tokyonight"/>
 
 </p>
 
@@ -70,7 +70,7 @@ I love building responsive websites, solving JavaScript problems, and continuous
 
 <p align="center">
 
-<img src="https://github-profile-trophy.vercel.app/?username=YOUR_USERNAME&theme=tokyonight&margin-w=15&margin-h=15"/>
+<img src="https://github-profile-trophy.vercel.app/?username=piyas011&theme=tokyonight&margin-w=15&margin-h=15"/>
 
 </p>
 
@@ -78,7 +78,7 @@ I love building responsive websites, solving JavaScript problems, and continuous
 
 # 📈 Contribution Graph
 
-[![Piyas's github activity graph](https://github-readme-activity-graph.vercel.app/graph?username=YOUR_USERNAME&theme=tokyo-night)](https://github.com/YOUR_USERNAME)
+[![Piyas's github activity graph](https://github-readme-activity-graph.vercel.app/graph?username=YOUR_USERNAME&theme=tokyo-night)](https://github.com/piyas011)
 
 ---
 
@@ -127,7 +127,7 @@ Git         █████████████████░░░ 85%
 
 <p>
 
-<a href="https://github.com/YOUR_USERNAME">
+<a href="https://github.com/piyas011">
 <img src="https://skillicons.dev/icons?i=github" />
 </a>
 
