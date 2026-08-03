@@ -1,4 +1,4 @@
-````markdown
+markdown
 <h1 align="center">Hi 👋, I'm Piyas</h1>
 
 <h3 align="center">
@@ -142,4 +142,3 @@ Git         █████████████████░░░ 85%
 If you like my work, don't forget to ⭐ my repositories.
 
 </p>
-````
