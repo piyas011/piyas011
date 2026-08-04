@@ -1,6 +1,6 @@
 <h1 align="center">Hi 👋, I'm Piyas</h1>
 
-<h3 align="center">💻 Passionate Frontend Web Developer from Bangladesh 🇧🇩</h3>
+<h3 align="center">💻 Passionate Web Developer from Bangladesh 🇧🇩</h3>
 
 <p align="center">
   I love building responsive websites, solving JavaScript problems, and learning modern web technologies.
