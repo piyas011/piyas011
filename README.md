@@ -33,13 +33,7 @@
 
 # 📊 GitHub Stats
 
-<p align="center">
-
-<img height="170" src="https://github-readme-stats.vercel.app/api?username=piyas011&show_icons=true&theme=tokyonight"/>
-
-<img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=piyas011&layout=compact&theme=tokyonight"/>
-
-</p>
+<img src="https://github-readme-stats-eight-theta.vercel.app/api?username=piyas011&show_icons=true&theme=tokyonight" />
 
 ---
 
