@@ -15,7 +15,7 @@
 # 👨‍💻 About Me
 
 - 🌱 Currently Learning **Advanced JavaScript**
-- 🎯 Goal: Become a Professional Frontend Developer
+- 🎯 Goal: Become a Professional Web Developer
 - 💻 Love Building Responsive Websites
 - 🚀 Improving Problem Solving Every Day
 - 📚 Self-Taught Web Developer
