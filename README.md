@@ -118,11 +118,13 @@ Git         █████████████████░░░ 85%
 # 🌐 Connect With Me
 
 <p align="center">
+  <a href="https://github.com/piyas011" target="_blank">
+    <img src="https://skillicons.dev/icons?i=github" height="50" alt="GitHub"/>
+  </a>
 
-<a href="https://github.com/piyas011">
-<img src="https://skillicons.dev/icons?i=github"/>
-</a>
-
+  <a href="https://www.facebook.com/piyas.ahmed.5249" target="_blank">
+    <img src="https://cdn.simpleicons.org/facebook/1877F2" height="50" alt="Facebook"/>
+  </a>
 </p>
 
 ---
