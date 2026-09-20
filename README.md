@@ -25,13 +25,6 @@
 
 ---
 
-# 🛠 Tech Stack
-
-<p align="center">
-<img src="https://skillicons.dev/icons?i=html,css,js,git,github,vscode,react" />
-</p>
-
----
 
 # 📊 GitHub Stats
 
